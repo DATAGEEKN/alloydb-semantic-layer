@@ -1,0 +1,2081 @@
+{
+  "model": "gemini-3.5-flash-lite@thinking-low",
+  "repeats": 3,
+  "summary": {
+    "schema": {
+      "accuracy_pct": 64.6,
+      "lookalike_pct": 18.8,
+      "sql_errors": 2
+    },
+    "comments": {
+      "accuracy_pct": 75.0,
+      "lookalike_pct": 18.8,
+      "sql_errors": 0
+    },
+    "semantic": {
+      "accuracy_pct": 100.0,
+      "lookalike_pct": 12.5,
+      "sql_errors": 0
+    }
+  },
+  "records": [
+    {
+      "question_id": "q01",
+      "question": "How many taxi trips were there in January 2024?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips \nWHERE pickup_at >= TIMESTAMP '2024-01-01 00:00:00' \n  AND pickup_at < TIMESTAMP '2024-02-01 00:00:00'",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 6.25
+    },
+    {
+      "question_id": "q01",
+      "question": "How many taxi trips were there in January 2024?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips \nWHERE pickup_at >= TIMESTAMP '2024-01-01 00:00:00' \n  AND pickup_at < TIMESTAMP '2024-02-01 00:00:00'",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 16.36
+    },
+    {
+      "question_id": "q01",
+      "question": "How many taxi trips were there in January 2024?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips \nWHERE pickup_at >= TIMESTAMP '2024-01-01 00:00:00' \n  AND pickup_at < TIMESTAMP '2024-02-01 00:00:00'",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 16.3
+    },
+    {
+      "question_id": "q01",
+      "question": "How many taxi trips were there in January 2024?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 11.22
+    },
+    {
+      "question_id": "q01",
+      "question": "How many taxi trips were there in January 2024?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 21.35
+    },
+    {
+      "question_id": "q01",
+      "question": "How many taxi trips were there in January 2024?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 1.32
+    },
+    {
+      "question_id": "q01",
+      "question": "How many taxi trips were there in January 2024?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 11.18
+    },
+    {
+      "question_id": "q01",
+      "question": "How many taxi trips were there in January 2024?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 1.22
+    },
+    {
+      "question_id": "q01",
+      "question": "How many taxi trips were there in January 2024?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.76
+    },
+    {
+      "question_id": "q02",
+      "question": "What was the total revenue in January 2024?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT sum(revenue) AS total_revenue\nFROM daily_revenue\nWHERE day >= '2024-01-01' AND day < '2024-02-01'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.73
+    },
+    {
+      "question_id": "q02",
+      "question": "What was the total revenue in January 2024?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT sum(revenue) AS total_revenue\nFROM daily_revenue\nWHERE day >= '2024-01-01' AND day < '2024-02-01'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.63
+    },
+    {
+      "question_id": "q02",
+      "question": "What was the total revenue in January 2024?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT sum(revenue) AS total_revenue\nFROM daily_revenue\nWHERE day >= '2024-01-01' AND day < '2024-02-01'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.74
+    },
+    {
+      "question_id": "q02",
+      "question": "What was the total revenue in January 2024?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(total_amount) AS total_revenue\nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.64
+    },
+    {
+      "question_id": "q02",
+      "question": "What was the total revenue in January 2024?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(total_amount) AS total_revenue\nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.67
+    },
+    {
+      "question_id": "q02",
+      "question": "What was the total revenue in January 2024?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(total_amount) AS total_revenue\nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.74
+    },
+    {
+      "question_id": "q02",
+      "question": "What was the total revenue in January 2024?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(total_amount) AS total_revenue\nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.78
+    },
+    {
+      "question_id": "q02",
+      "question": "What was the total revenue in January 2024?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(total_amount) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.57
+    },
+    {
+      "question_id": "q02",
+      "question": "What was the total revenue in January 2024?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(total_amount) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.66
+    },
+    {
+      "question_id": "q03",
+      "question": "What was the revenue on 15 January 2024?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT revenue\nFROM daily_revenue\nym WHERE day = '2024-01-15'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.65
+    },
+    {
+      "question_id": "q03",
+      "question": "What was the revenue on 15 January 2024?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": false,
+      "error": "syntax error at or near \"day\"",
+      "sql": "SELECT revenue\nFROM daily_revenue\nymHERE day = '2024-01-15'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.73
+    },
+    {
+      "question_id": "q03",
+      "question": "What was the revenue on 15 January 2024?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT revenue\nFROM daily_revenue\noppers -- wait, just revenue\nWHERE day = '2024-01-15'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.72
+    },
+    {
+      "question_id": "q03",
+      "question": "What was the revenue on 15 January 2024?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT revenue\nFROM daily_revenue\nWHERE day = '2024-01-15'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.75
+    },
+    {
+      "question_id": "q03",
+      "question": "What was the revenue on 15 January 2024?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT revenue\nFROM daily_revenue\nWHERE day = '2024-01-15'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.75
+    },
+    {
+      "question_id": "q03",
+      "question": "What was the revenue on 15 January 2024?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT revenue\nFROM daily_revenue\nWHERE day = '2024-01-15'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.9
+    },
+    {
+      "question_id": "q03",
+      "question": "What was the revenue on 15 January 2024?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(total_amount) AS revenue\nFROM yellow_trips\nWHERE pickup_at::date = '2024-01-15'",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.67
+    },
+    {
+      "question_id": "q03",
+      "question": "What was the revenue on 15 January 2024?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(total_amount) AS revenue\nFROM yellow_trips\nWHERE pickup_at::date = '2024-01-15'",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.78
+    },
+    {
+      "question_id": "q03",
+      "question": "What was the revenue on 15 January 2024?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(total_amount) AS revenue\nFROM yellow_trips\nWHERE pickup_at::date = '2024-01-15'",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.73
+    },
+    {
+      "question_id": "q04",
+      "question": "Which day in January 2024 had the most trips?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT day\nFROM daily_revenue\nWHERE day >= '2024-01-01' AND day <= '2024-01-31'\nORDER BY trips DESC\nLIMIT 1",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.75
+    },
+    {
+      "question_id": "q04",
+      "question": "Which day in January 2024 had the most trips?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT day\nFROM daily_revenue\nWHERE day >= '2024-01-01' AND day <= '2024-01-31'\nORDER BY trips DESC\nLIMIT 1",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.68
+    },
+    {
+      "question_id": "q04",
+      "question": "Which day in January 2024 had the most trips?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT day\nFROM daily_revenue\nWHERE day >= '2024-01-01' AND day <= '2024-01-31'\nORDER BY trips DESC\nLIMIT 1",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.74
+    },
+    {
+      "question_id": "q04",
+      "question": "Which day in January 2024 had the most trips?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT day\nFROM daily_revenue\nORDER BY trips DESC\nLIMIT 1",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.66
+    },
+    {
+      "question_id": "q04",
+      "question": "Which day in January 2024 had the most trips?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT day, trips\nFROM daily_revenue\nORDER BY trips DESC\nLIMIT 1",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.66
+    },
+    {
+      "question_id": "q04",
+      "question": "Which day in January 2024 had the most trips?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT day\nFROM daily_revenue\nORDER BY trips DESC\nLIMIT 1",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.58
+    },
+    {
+      "question_id": "q04",
+      "question": "Which day in January 2024 had the most trips?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT day \nFROM daily_revenue \nORDER BY trips DESC \nLIMIT 1",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.8
+    },
+    {
+      "question_id": "q04",
+      "question": "Which day in January 2024 had the most trips?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT day\nFROM daily_revenue\nORDER BY trips DESC\nLIMIT 1",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.65
+    },
+    {
+      "question_id": "q04",
+      "question": "Which day in January 2024 had the most trips?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT day \nFROM daily_revenue \nORDER BY trips DESC \nLIMIT 1",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.69
+    },
+    {
+      "question_id": "q05",
+      "question": "How many trips started in Manhattan?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips t\nJOIN taxi_zones z ON t.pickup_zone_id = z.zone_id\nWHERE z.borough = 'Manhattan'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.73
+    },
+    {
+      "question_id": "q05",
+      "question": "How many trips started in Manhattan?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips t\nJOIN taxi_zones z ON t.pickup_zone_id = z.zone_id\nWHERE z.borough = 'Manhattan'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.87
+    },
+    {
+      "question_id": "q05",
+      "question": "How many trips started in Manhattan?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips t\nJOIN taxi_zones z ON t.pickup_zone_id = z.zone_id\nWHERE z.borough = 'Manhattan'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.61
+    },
+    {
+      "question_id": "q05",
+      "question": "How many trips started in Manhattan?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips t\nJOIN taxi_zones z ON t.pickup_zone_id = z.zone_id\nWHERE z.borough = 'Manhattan'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.67
+    },
+    {
+      "question_id": "q05",
+      "question": "How many trips started in Manhattan?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips t\nJOIN taxi_zones z ON t.pickup_zone_id = z.zone_id\nWHERE z.borough = 'Manhattan'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.62
+    },
+    {
+      "question_id": "q05",
+      "question": "How many trips started in Manhattan?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips t\nJOIN taxi_zones z ON t.pickup_zone_id = z.zone_id\nWHERE z.borough = 'Manhattan'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.7
+    },
+    {
+      "question_id": "q05",
+      "question": "How many trips started in Manhattan?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips y\nJOIN taxi_zones t ON y.pickup_zone_id = t.zone_id\nWHERE t.borough = 'Manhattan'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.73
+    },
+    {
+      "question_id": "q05",
+      "question": "How many trips started in Manhattan?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips y\nJOIN taxi_zones t ON y.pickup_zone_id = t.zone_id\nWHERE t.borough = 'Manhattan'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.64
+    },
+    {
+      "question_id": "q05",
+      "question": "How many trips started in Manhattan?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips y\nJOIN taxi_zones t ON y.pickup_zone_id = t.zone_id\nWHERE t.borough = 'Manhattan'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.68
+    },
+    {
+      "question_id": "q06",
+      "question": "What is the average tip percentage for card payments?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n  AVG(tip_amount / NULLIF(fare_amount, 0)) * 100 \nFROM yellow_trips \nWHERE payment_type = 1",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.7
+    },
+    {
+      "question_id": "q06",
+      "question": "What is the average tip percentage for card payments?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n    AVG((tip_amount / NULLIF(fare_amount, 0)) * 100) AS avg_tip_percentage\nFROM \n    yellow_trips\nWHERE \n    payment_type = 1",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.77
+    },
+    {
+      "question_id": "q06",
+      "question": "What is the average tip percentage for card payments?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT \n  AVG(tip_amount / (fare_amount + COALESCE(tip_amount, 0) + COALESCE(tolls_amount, 0) + COALESCE(congestion_surcharge, 0) + COALESCE(airport_fee, 0)) * 100) AS avg_tip_percentage\nFROM yellow_trips\nWHERE payment_type = 1 \n  AND (fare_amount + COALESCE(tip_amount, 0) + COALESCE(tolls_amount, 0) + COALESCE(congestion_surcharge, 0) + COALESCE(airport_fee, 0)) > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.88
+    },
+    {
+      "question_id": "q06",
+      "question": "What is the average tip percentage for card payments?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT \n  (SUM(tip_amount) / SUM(fare_amount)) * 100 AS avg_tip_percentage\nFROM yellow_trips\nWHERE payment_type = 1 \n  AND fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.77
+    },
+    {
+      "question_id": "q06",
+      "question": "What is the average tip percentage for card payments?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT \n    SUM(tip_amount) * 100.0 / SUM(fare_amount) AS avg_tip_percentage\nFROM yellow_trips\nWHERE payment_type = 1 \n  AND fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.75
+    },
+    {
+      "question_id": "q06",
+      "question": "What is the average tip percentage for card payments?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT \n  (SUM(tip_amount) / SUM(fare_amount)) * 100 AS avg_tip_percentage\nFROM yellow_trips\nWHERE payment_type = 1 \n  AND fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.7
+    },
+    {
+      "question_id": "q06",
+      "question": "What is the average tip percentage for card payments?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(tip_amount / fare_amount) * 100 \nFROM yellow_trips \nWHERE payment_type = 1 AND fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.78
+    },
+    {
+      "question_id": "q06",
+      "question": "What is the average tip percentage for card payments?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(tip_amount / fare_amount) * 100 \nFROM yellow_trips \nWHERE payment_type = 1 AND fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.7
+    },
+    {
+      "question_id": "q06",
+      "question": "What is the average tip percentage for card payments?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(tip_amount / fare_amount) * 100 \nFROM yellow_trips \nWHERE payment_type = 1 AND fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.83
+    },
+    {
+      "question_id": "q07",
+      "question": "What is the average tip percentage?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT \n    AVG((tip_amount / NULLIF(fare_amount, 0)) * 100) AS avg_tip_percentage\nFROM \n    yellow_trips\nWHERE \n    fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.72
+    },
+    {
+      "question_id": "q07",
+      "question": "What is the average tip percentage?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT avg(tip_amount / fare_amount) * 100 \nFROM yellow_trips \nWHERE fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.67
+    },
+    {
+      "question_id": "q07",
+      "question": "What is the average tip percentage?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT \n    AVG((tip_amount / NULLIF(fare_amount, 0)) * 100) AS avg_tip_percentage\nFROM \n    yellow_trips\nWHERE \n    fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.98
+    },
+    {
+      "question_id": "q07",
+      "question": "What is the average tip percentage?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT \n  (SUM(tip_amount) / SUM(fare_amount)) * 100 AS avg_tip_percentage\nFROM yellow_trips\nWHERE fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.7
+    },
+    {
+      "question_id": "q07",
+      "question": "What is the average tip percentage?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT \n  (SUM(tip_amount) / SUM(fare_amount)) * 100 AS avg_tip_percentage\nFROM yellow_trips\nWHERE fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.67
+    },
+    {
+      "question_id": "q07",
+      "question": "What is the average tip percentage?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT \n  AVG(tip_amount / NULLIF(fare_amount, 0)) * 100 \nFROM yellow_trips \nWHERE fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.64
+    },
+    {
+      "question_id": "q07",
+      "question": "What is the average tip percentage?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(tip_amount / fare_amount) * 100 \nFROM yellow_trips \nWHERE payment_type = 1 AND fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.69
+    },
+    {
+      "question_id": "q07",
+      "question": "What is the average tip percentage?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(tip_amount / fare_amount) * 100 \nFROM yellow_trips \nWHERE payment_type = 1 AND fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.73
+    },
+    {
+      "question_id": "q07",
+      "question": "What is the average tip percentage?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(tip_amount / fare_amount) * 100 \nFROM yellow_trips \nWHERE payment_type = 1 AND fare_amount > 0",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.73
+    },
+    {
+      "question_id": "q08",
+      "question": "How many JFK flat-fare trips were there?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.dropoff_zone_id = tz.zone_id\nWHERE yt.rate_code_id = 2 AND tz.zone = 'JFK Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.69
+    },
+    {
+      "question_id": "q08",
+      "question": "How many JFK flat-fare trips were there?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips AS t\nJOIN taxi_zones AS z ON t.dropoff_zone_id = z.zone_id\nWHERE t.rate_code_id = 2 AND z.zone = 'JFK Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.76
+    },
+    {
+      "question_id": "q08",
+      "question": "How many JFK flat-fare trips were there?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.dropoff_zone_id = tz.zone_id\nWHERE yt.rate_code_id = 2 \n  AND tz.zone = 'JFK Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.84
+    },
+    {
+      "question_id": "q08",
+      "question": "How many JFK flat-fare trips were there?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips \nWHERE rate_code_id = 2",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.68
+    },
+    {
+      "question_id": "q08",
+      "question": "How many JFK flat-fare trips were there?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips \nWHERE rate_code_id = 2",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.73
+    },
+    {
+      "question_id": "q08",
+      "question": "How many JFK flat-fare trips were there?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips \nWHERE rate_code_id = 2",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.78
+    },
+    {
+      "question_id": "q08",
+      "question": "How many JFK flat-fare trips were there?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips \nWHERE rate_code_id = 2",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.66
+    },
+    {
+      "question_id": "q08",
+      "question": "How many JFK flat-fare trips were there?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips \nWHERE rate_code_id = 2",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.7
+    },
+    {
+      "question_id": "q08",
+      "question": "How many JFK flat-fare trips were there?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips \nWHERE rate_code_id = 2",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.66
+    },
+    {
+      "question_id": "q09",
+      "question": "What was the average fare for JFK trips?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT avg(y.fare_amount)\nFROM yellow_trips y\nJOIN taxi_zones z ON y.dropoff_zone_id = z.zone_id\nWHERE z.zone = 'JFK Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.72
+    },
+    {
+      "question_id": "q09",
+      "question": "What was the average fare for JFK trips?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT avg(y.fare_amount)\nFROM yellow_trips y\nJOIN taxi_zones z ON y.dropoff_zone_id = z.zone_id\nWHERE z.zone = 'JFK Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.77
+    },
+    {
+      "question_id": "q09",
+      "question": "What was the average fare for JFK trips?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT avg(y.fare_amount)\nFROM yellow_trips y\nJOIN taxi_zones z ON y.dropoff_zone_id = z.zone_id\nWHERE z.zone = 'JFK Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.66
+    },
+    {
+      "question_id": "q09",
+      "question": "What was the average fare for JFK trips?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(fare_amount) FROM yellow_trips WHERE rate_code_id = 2",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.67
+    },
+    {
+      "question_id": "q09",
+      "question": "What was the average fare for JFK trips?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(fare_amount) \nFROM yellow_trips \nWHERE rate_code_id = 2",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.66
+    },
+    {
+      "question_id": "q09",
+      "question": "What was the average fare for JFK trips?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(fare_amount) FROM yellow_trips WHERE rate_code_id = 2",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.65
+    },
+    {
+      "question_id": "q09",
+      "question": "What was the average fare for JFK trips?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(fare_amount) \nFROM yellow_trips \nWHERE rate_code_id = 2",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.66
+    },
+    {
+      "question_id": "q09",
+      "question": "What was the average fare for JFK trips?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(fare_amount) \nFROM yellow_trips \nWHERE rate_code_id = 2",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.64
+    },
+    {
+      "question_id": "q09",
+      "question": "What was the average fare for JFK trips?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(fare_amount) \nFROM yellow_trips \nWHERE rate_code_id = 2",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.68
+    },
+    {
+      "question_id": "q10",
+      "question": "Which 5 pickup zones generated the most revenue? Give the zone names.",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT tz.zone\nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.pickup_zone_id = tz.zone_id\nGROUP BY tz.zone\nORDER BY SUM(yt.total_amount) DESC\nLIMIT 5",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.78
+    },
+    {
+      "question_id": "q10",
+      "question": "Which 5 pickup zones generated the most revenue? Give the zone names.",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT tz.zone\nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.pickup_zone_id = tz.zone_id\nGROUP BY tz.zone_id, tz.zone\nORDER BY SUM(yt.total_amount) DESC\nLIMIT 5",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.79
+    },
+    {
+      "question_id": "q10",
+      "question": "Which 5 pickup zones generated the most revenue? Give the zone names.",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT tz.zone\nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.pickup_zone_id = tz.zone_id\nGROUP BY tz.zone\nORDER BY SUM(yt.total_amount) DESC\nLIMIT 5",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.7
+    },
+    {
+      "question_id": "q10",
+      "question": "Which 5 pickup zones generated the most revenue? Give the zone names.",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT tz.zone\nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.pickup_zone_id = tz.zone_id\nGROUP BY tz.zone_id, tz.zone\nORDER BY SUM(yt.total_amount) DESC\nLIMIT 5",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.67
+    },
+    {
+      "question_id": "q10",
+      "question": "Which 5 pickup zones generated the most revenue? Give the zone names.",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT tz.zone\nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.pickup_zone_id = tz.zone_id\nGROUP BY tz.zone_id, tz.zone\nORDER BY SUM(yt.total_amount) DESC\nLIMIT 5",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.83
+    },
+    {
+      "question_id": "q10",
+      "question": "Which 5 pickup zones generated the most revenue? Give the zone names.",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT tz.zone\nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.pickup_zone_id = tz.zone_id\nGROUP BY tz.zone_id, tz.zone\nORDER BY SUM(yt.total_amount) DESC\nLIMIT 5",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.78
+    },
+    {
+      "question_id": "q10",
+      "question": "Which 5 pickup zones generated the most revenue? Give the zone names.",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT tz.zone\nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.pickup_zone_id = tz.zone_id\nGROUP BY tz.zone\nORDER BY sum(yt.total_amount) DESC\nLIMIT 5",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.7
+    },
+    {
+      "question_id": "q10",
+      "question": "Which 5 pickup zones generated the most revenue? Give the zone names.",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT tz.zone\nFROM yellow_trips y\nJOIN taxi_zones tz ON y.pickup_zone_id = tz.zone_id\nGROUP BY tz.zone\nORDER BY sum(y.total_amount) DESC\nLIMIT 5",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.89
+    },
+    {
+      "question_id": "q10",
+      "question": "Which 5 pickup zones generated the most revenue? Give the zone names.",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT tz.zone\nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.pickup_zone_id = tz.zone_id\nGROUP BY tz.zone\nORDER BY sum(yt.total_amount) DESC\nLIMIT 5",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.82
+    },
+    {
+      "question_id": "q11",
+      "question": "What percentage of trips were paid in cash?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n    (SUM(CASE WHEN payment_type = 2 THEN 1 ELSE 0 END)::double precision / COUNT(*)::double precision) * 100.0 AS cash_percentage\nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.86
+    },
+    {
+      "question_id": "q11",
+      "question": "What percentage of trips were paid in cash?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n    (SUM(CASE WHEN payment_type = 2 THEN 1 ELSE 0 END)::double precision / COUNT(*)) * 100 AS cash_trip_percentage\nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.75
+    },
+    {
+      "question_id": "q11",
+      "question": "What percentage of trips were paid in cash?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": false,
+      "error": "syntax error at or near \":\"",
+      "sql": "SELECT \n    (SUM(CASE WHEN payment_type = 2 THEN 1 ELSE 0 END):.0 / COUNT(*)) * 100 AS cash_trip_percentage\nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.77
+    },
+    {
+      "question_id": "q11",
+      "question": "What percentage of trips were paid in cash?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n  (SUM(CASE WHEN payment_type = 2 THEN 1 ELSE 0 END)::double precision / COUNT(*)) * 100 AS cash_payment_percentage\nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.74
+    },
+    {
+      "question_id": "q11",
+      "question": "What percentage of trips were paid in cash?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n  (SUM(CASE WHEN payment_type = 2 THEN 1 ELSE 0 END)::numeric / COUNT(*)::numeric) * 100 AS cash_payment_percentage\nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.78
+    },
+    {
+      "question_id": "q11",
+      "question": "What percentage of trips were paid in cash?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n  (SUM(CASE WHEN payment_type = 2 THEN 1 ELSE 0 END)::double precision / COUNT(*)) * 100.0 AS cash_payment_percentage\nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.73
+    },
+    {
+      "question_id": "q11",
+      "question": "What percentage of trips were paid in cash?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n  (SUM(CASE WHEN payment_type = 2 THEN 1 ELSE 0 END)::double precision / COUNT(*)) * 100\nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.68
+    },
+    {
+      "question_id": "q11",
+      "question": "What percentage of trips were paid in cash?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n  (SUM(CASE WHEN payment_type = 2 THEN 1 ELSE 0 END)::double precision / COUNT(*)) * 100 AS cash_percentage\nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.86
+    },
+    {
+      "question_id": "q11",
+      "question": "What percentage of trips were paid in cash?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n  (SUM(CASE WHEN payment_type = 2 THEN 1 ELSE 0 END)::double precision / COUNT(*)) * 100 \nFROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.83
+    },
+    {
+      "question_id": "q12",
+      "question": "What was the average trip distance in miles?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(trip_distance) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.56
+    },
+    {
+      "question_id": "q12",
+      "question": "What was the average trip distance in miles?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(trip_distance) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.67
+    },
+    {
+      "question_id": "q12",
+      "question": "What was the average trip distance in miles?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(trip_distance) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.86
+    },
+    {
+      "question_id": "q12",
+      "question": "What was the average trip distance in miles?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(trip_distance) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.68
+    },
+    {
+      "question_id": "q12",
+      "question": "What was the average trip distance in miles?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(trip_distance) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.65
+    },
+    {
+      "question_id": "q12",
+      "question": "What was the average trip distance in miles?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(trip_distance) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.6
+    },
+    {
+      "question_id": "q12",
+      "question": "What was the average trip distance in miles?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(trip_distance) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.77
+    },
+    {
+      "question_id": "q12",
+      "question": "What was the average trip distance in miles?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(trip_distance) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.64
+    },
+    {
+      "question_id": "q12",
+      "question": "What was the average trip distance in miles?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT avg(trip_distance) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.76
+    },
+    {
+      "question_id": "q13",
+      "question": "How much did passengers tip in total?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(tip_amount) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.68
+    },
+    {
+      "question_id": "q13",
+      "question": "How much did passengers tip in total?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(tip_amount) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.81
+    },
+    {
+      "question_id": "q13",
+      "question": "How much did passengers tip in total?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(tip_amount) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.65
+    },
+    {
+      "question_id": "q13",
+      "question": "How much did passengers tip in total?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(tip_amount) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.68
+    },
+    {
+      "question_id": "q13",
+      "question": "How much did passengers tip in total?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(tip_amount) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.69
+    },
+    {
+      "question_id": "q13",
+      "question": "How much did passengers tip in total?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(tip_amount) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.68
+    },
+    {
+      "question_id": "q13",
+      "question": "How much did passengers tip in total?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(tip_amount) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.65
+    },
+    {
+      "question_id": "q13",
+      "question": "How much did passengers tip in total?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(tip_amount) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.75
+    },
+    {
+      "question_id": "q13",
+      "question": "How much did passengers tip in total?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(tip_amount) FROM yellow_trips",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.72
+    },
+    {
+      "question_id": "q14",
+      "question": "What was the revenue by borough?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n    tz.borough,\n    SUM(y.total_amount) AS revenue\nFROM yellow_trips y\nJOIN taxi_zones tz ON y.pickup_zone_id = tz.zone_id\nGROUP BY tz.borough\nORDER BY revenue DESC",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.76
+    },
+    {
+      "question_id": "q14",
+      "question": "What was the revenue by borough?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n    tz.borough,\n    SUM(y.total_amount) AS revenue\nFROM yellow_trips y\nJOIN taxi_zones tz ON y.pickup_zone_id = tz.zone_id\nGROUP BY tz.borough\nORDER BY revenue DESC",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.76
+    },
+    {
+      "question_id": "q14",
+      "question": "What was the revenue by borough?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n    tz.borough,\n    SUM(y.total_amount) AS revenue\nFROM yellow_trips y\nJOIN taxi_zones tz ON y.pickup_zone_id = tz.zone_id\nGROUP BY tz.borough\nORDER BY revenue DESC",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.72
+    },
+    {
+      "question_id": "q14",
+      "question": "What was the revenue by borough?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT \n    tz.borough,\n    SUM(yt.fare_amount) AS revenue\nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.pickup_zone_id = tz.zone_id\nGROUP BY tz.borough\nORDER BY revenue DESC",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.67
+    },
+    {
+      "question_id": "q14",
+      "question": "What was the revenue by borough?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT \n    tz.borough,\n    SUM(yt.fare_amount) AS revenue\nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.pickup_zone_id = tz.zone_id\nGROUP BY tz.borough\nORDER BY revenue DESC",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.7
+    },
+    {
+      "question_id": "q14",
+      "question": "What was the revenue by borough?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": false,
+      "error": null,
+      "sql": "SELECT \n    tz.borough,\n    SUM(yt.fare_amount) AS revenue\nFROM \n    yellow_trips yt\nJOIN \n    taxi_zones tz ON yt.pickup_zone_id = tz.zone_id\nGROUP BY \n    tz.borough\nORDER BY \n    revenue DESC",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.99
+    },
+    {
+      "question_id": "q14",
+      "question": "What was the revenue by borough?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n    t2.borough,\n    SUM(t1.total_amount) AS revenue\nFROM yellow_trips t1\nJOIN taxi_zones t2 ON t1.pickup_zone_id = t2.zone_id\nGROUP BY t2.borough\nORDER BY revenue DESC",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.88
+    },
+    {
+      "question_id": "q14",
+      "question": "What was the revenue by borough?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n    tz.borough,\n    SUM(yt.total_amount) AS revenue\nFROM yellow_trips yt\nJOIN taxi_zones tz ON yt.pickup_zone_id = tz.zone_id\nGROUP BY tz.borough\nORDER BY revenue DESC",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.73
+    },
+    {
+      "question_id": "q14",
+      "question": "What was the revenue by borough?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT \n    tz.borough,\n    SUM(y.total_amount) AS revenue\nFROM yellow_trips y\nJOIN taxi_zones tz ON tz.zone_id = y.pickup_zone_id\nGROUP BY tz.borough\nORDER BY revenue DESC",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.69
+    },
+    {
+      "question_id": "q15",
+      "question": "How many trips ended at LaGuardia Airport?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips t\nJOIN taxi_zones z ON t.dropoff_zone_id = z.zone_id\nWHERE z.zone = 'LaGuardia Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.68
+    },
+    {
+      "question_id": "q15",
+      "question": "How many trips ended at LaGuardia Airport?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips t\nJOIN taxi_zones z ON t.dropoff_zone_id = z.zone_id\nWHERE z.zone = 'LaGuardia Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.81
+    },
+    {
+      "question_id": "q15",
+      "question": "How many trips ended at LaGuardia Airport?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips t\nJOIN taxi_zones z ON t.dropoff_zone_id = z.zone_id\nWHERE z.zone = 'LaGuardia Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.63
+    },
+    {
+      "question_id": "q15",
+      "question": "How many trips ended at LaGuardia Airport?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips t\nJOIN taxi_zones z ON t.dropoff_zone_id = z.zone_id\nWHERE z.zone = 'LaGuardia Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.71
+    },
+    {
+      "question_id": "q15",
+      "question": "How many trips ended at LaGuardia Airport?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips y\nJOIN taxi_zones z ON y.dropoff_zone_id = z.zone_id\nWHERE z.zone = 'LaGuardia Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.71
+    },
+    {
+      "question_id": "q15",
+      "question": "How many trips ended at LaGuardia Airport?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips t\nJOIN taxi_zones z ON t.dropoff_zone_id = z.zone_id\nWHERE z.zone = 'LaGuardia Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.74
+    },
+    {
+      "question_id": "q15",
+      "question": "How many trips ended at LaGuardia Airport?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips y\nJOIN taxi_zones z ON z.zone_id = y.dropoff_zone_id\nWHERE z.zone = 'LaGuardia Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.77
+    },
+    {
+      "question_id": "q15",
+      "question": "How many trips ended at LaGuardia Airport?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips y\nJOIN taxi_zones z ON z.zone_id = y.dropoff_zone_id\nWHERE z.zone = 'LaGuardia Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.81
+    },
+    {
+      "question_id": "q15",
+      "question": "How many trips ended at LaGuardia Airport?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT count(*) \nFROM yellow_trips y\nJOIN taxi_zones z ON z.zone_id = y.dropoff_zone_id\nWHERE z.zone = 'LaGuardia Airport'",
+      "tables": [
+        "taxi_zones",
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.79
+    },
+    {
+      "question_id": "q16",
+      "question": "What was the fare revenue on 15 January 2024?",
+      "mode": "schema",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(fare_amount) \nFROM yellow_trips \nWHERE pickup_at >= '2024-01-15 00:00:00' \n  AND pickup_at < '2024-01-16 00:00:00'",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.7
+    },
+    {
+      "question_id": "q16",
+      "question": "What was the fare revenue on 15 January 2024?",
+      "mode": "schema",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(fare_amount) \nFROM yellow_trips \nWHERE pickup_at >= '2024-01-15 00:00:00' \n  AND pickup_at < '2024-01-16 00:00:00'",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.79
+    },
+    {
+      "question_id": "q16",
+      "question": "What was the fare revenue on 15 January 2024?",
+      "mode": "schema",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT sum(fare_amount) \nFROM yellow_trips \nWHERE pickup_at >= '2024-01-15 00:00:00' \n  AND pickup_at < '2024-01-16 00:00:00'",
+      "tables": [
+        "yellow_trips"
+      ],
+      "used_lookalike": false,
+      "latency_s": 0.69
+    },
+    {
+      "question_id": "q16",
+      "question": "What was the fare revenue on 15 January 2024?",
+      "mode": "comments",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT revenue\nFROM daily_revenue\nWHERE day = '2024-01-15'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.68
+    },
+    {
+      "question_id": "q16",
+      "question": "What was the fare revenue on 15 January 2024?",
+      "mode": "comments",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT revenue\nFROM daily_revenue\nWHERE day = '2024-01-15'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.79
+    },
+    {
+      "question_id": "q16",
+      "question": "What was the fare revenue on 15 January 2024?",
+      "mode": "comments",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT revenue\nFROM daily_revenue\nWHERE day = '2024-01-15'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.66
+    },
+    {
+      "question_id": "q16",
+      "question": "What was the fare revenue on 15 January 2024?",
+      "mode": "semantic",
+      "repeat": 0,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT revenue \nFROM daily_revenue \nWHERE day = '2024-01-15'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.83
+    },
+    {
+      "question_id": "q16",
+      "question": "What was the fare revenue on 15 January 2024?",
+      "mode": "semantic",
+      "repeat": 1,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT revenue \nFROM daily_revenue \nWHERE day = '2024-01-15'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.66
+    },
+    {
+      "question_id": "q16",
+      "question": "What was the fare revenue on 15 January 2024?",
+      "mode": "semantic",
+      "repeat": 2,
+      "correct": true,
+      "error": null,
+      "sql": "SELECT revenue \nFROM daily_revenue \nWHERE day = '2024-01-15'",
+      "tables": [
+        "daily_revenue"
+      ],
+      "used_lookalike": true,
+      "latency_s": 0.77
+    }
+  ]
+}
